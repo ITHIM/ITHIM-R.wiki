@@ -4,8 +4,8 @@ Welcome to the ITHIM-R wiki!
 ITHIM-R is a concerted effort to harmonize various versions of the Integrated Transport and Health Impact Modelling Tool (ITHIM) based on a common R-code platform.
 As part of this effort, the goals are to
 1. to update several key methods 
-2. to make ITHIM more user friendly 
-3. to make ITHIM more flexible and modular by moving to an R-based code, so it can be combined with the other tools/models, and organically expanded.
+2. to make ITHIM more userfriendly 
+3. to make ITHIM more flexible and modular by moving to an R-based code, so it can be combined with other tools/models, and organically expanded.
 
 More information on ITHIM: http://www.cedar.iph.cam.ac.uk/research/modelling/ithim/
 
@@ -13,7 +13,7 @@ More information on ITHIM: http://www.cedar.iph.cam.ac.uk/research/modelling/ith
 The project will distinguish 3 main phases. For detailed information, follow links to sub-pages. 
  
 **1. Phase: Concept, methods and structure**  
-In phase 1 we will develop a detailed tool architecture, which consists of
+In phase 1 we will develop a detailed [[tool architecture]], which consists of
 * identify existing tools/modules and features and harmonize their intersections
 * identify objectives for new features
 * organize tool features along a master-flow chart
