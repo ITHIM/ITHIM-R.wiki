@@ -6,3 +6,4 @@ a little bit of guidance on the use of GitHub issues
 * you can tag collaboraters with @username
 * you can use various markdown format features. Checklists in particular can be helpful
 * you can assign issues and label them. Make generous use of labels!
+* you can link to wiki pages, or anything else
