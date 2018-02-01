@@ -60,6 +60,8 @@ For:
 + identification of issues
 + assignment of tasks
 
+Here are the [[Call minutes]], to the extent available
+
 Not for: 
 - detailed technical discussions
 - coding issues
