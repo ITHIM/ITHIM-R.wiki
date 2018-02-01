@@ -1,4 +1,6 @@
 Welcome to the ITHIM-R wiki!
+On this page you should find links to the most relevant information about the project.
+For an overview of the entire WIKI, see [[TOC]]
 
 # What is ITHIM-R? 
 ITHIM-R is a concerted effort to harmonize various versions of the Integrated Transport and Health Impact Modelling Tool (ITHIM) based on a common R-code platform.
@@ -17,6 +19,7 @@ In phase 1 we will develop a detailed [[tool architecture]], which consists of
 * identify [[existing tools/modules]] and features and harmonize their intersections
 * identify [[objectives for new features]]
 * organize tool features along a [[master-flow chart]]
+* define [[tool modules]] and [[work streams]]
 * harmonize [[terminology]]
 * identify, define overall [[methods]], and methodological details to the extent possible
 * identify [[future issues]] that we'll need to be addressed down the line  
@@ -38,7 +41,11 @@ Chief programmer: Ali Abbas (guidance and integration of R-coding efforts, phase
 Project manager: Thomas Götschi (communication and documentation tools, coordination of phase 2)  
 Collaborators: Belen Zapata, Daniel Fuller, Jason Vargo, Neil Maizlish, Rahul Goel, Rob Johnson, Sam Younkin    
 
-Interested to contribute? see contact information here: http://www.cedar.iph.cam.ac.uk/research/modelling/ithim/ 
+# [[Communication channels]]
+To communicate efficiently we have several "[[Communication channels]]" in place. Take a minute to see what they're intended for. 
+
+# Contact
+Interested in contributing? see contact information here: http://www.cedar.iph.cam.ac.uk/research/modelling/ithim/ 
 
 
  
