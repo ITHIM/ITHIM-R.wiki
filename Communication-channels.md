@@ -33,8 +33,9 @@ For:
 + ongoing discussions, issues that need resolution
 Not for:
 - detailed chit chat that does not need to be archived
-- large attachments (basic figures can be helpful)
-([[How to use GitHub issues?]])
+- large attachments (basic figures can be helpful)  
+
+[[How to use GitHub issues?]]
 
 ### Slack
 For: 
