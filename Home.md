@@ -39,7 +39,7 @@ Principal investigator: James Woodcock (overall concept and project goals)
 Chief modeller: Marko Tainio (modelling approaches and tool architecture, coordination phase 1)  
 Chief programmer: Ali Abbas (guidance and integration of R-coding efforts, phase 2)  
 Project manager: Thomas Götschi (communication and documentation tools, coordination of phase 2)  
-Collaborators: Belen Zapata, Daniel Fuller, Jason Vargo, Neil Maizlish, Rahul Goel, Rob Johnson, Sam Younkin    
+Collaborators: Belen Zapata, Daniel Fuller, Jason Vargo, Neil Maizlish, Rahul Goel, Rob Johnson, Sam Younkin, Andrea Calderon, Patricia    
 
 # [[Communication channels]]
 To communicate efficiently we have several "[[Communication channels]]" in place. Take a minute to see what they're intended for. 
