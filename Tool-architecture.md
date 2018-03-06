@@ -38,9 +38,9 @@ A possible way to think of **ITHIM-R Modules** could look as follows
 
 
 1. Overarching domains
-    1. Coding guidelines
-    1. Documentation
-    1. Scientific publications
+    1. [[Coding guidelines]]
+    1. [[Documentation]]
+    1. [[Scientific publications]]
     1. Dissemenination
     1. Case studies/applications
 
