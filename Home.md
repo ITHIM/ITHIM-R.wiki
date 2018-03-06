@@ -16,7 +16,7 @@ The project will distinguish 3 main phases. For detailed information, follow lin
  
 **1. Phase: Concept, methods and structure**  
 In phase 1 we will develop a detailed [[tool architecture]], which consists of
-* identify [[Existing ITHIM versions, tools, modules]] and features and harmonize their intersections
+* identify [[existing ITHIM versions, tools, modules]] and features and harmonize their intersections
 * identify [[objectives for new features]]
 * organize tool features along a [[master-flow chart]]
 * define [[tool modules]] and [[work streams]]
