@@ -1,4 +1,4 @@
-a little bit of guidance on the use of GitHub issues
+a little bit of guidance on the use of [GitHub Isssues for ITHIM-R](https://github.com/ITHIM/ITHIM-R/issues)
 
 * issues can be anything from general discussions to very specific tasks, questions, problems
 * try not to mix unrelated stuff, avoid laundry lists. - instead, start new issues, and link them
