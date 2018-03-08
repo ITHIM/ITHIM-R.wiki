@@ -7,7 +7,7 @@ Tool architecture includes the process of:
 * defining and harmonizing a [[nomenclature]] by which structural elements are referred to. 
 * maintaining an [[overview of code files]] and other documents
 
-# ITHIM-R Workflow (Modules)
+# ITHIM-R Modules (workflow)
 (workflow here refers to the main, linear flow from inputs to outputs. Think of it as a highly simplified architecture. Or an attempt to explore [[nomenclature]]. Also see [[master flow chart]])
 
 A possible way to think of **ITHIM-R Modules** could look as follows
