@@ -12,26 +12,26 @@ Tool architecture includes the process of:
 
 A possible way to think of **ITHIM-R Modules** could look as follows
 
-1. Data requirements
+1. **Data requirements**
 (user input data, generic data used by the tool, and their various formats, implications)
-1. Data harmonization
+1. **Data harmonization**
 (how the various data formats are converted to generic ITHIM formats)
-1. Scenario Definition
+1. **Scenario Definition**
 (use case definitions, criteria)
-1. Synthetic population 
+1. **Synthetic population** 
 (the product of all population input data)
-1. Exposure calculations
+1. **Exposure calculations**
 (adding distributions of various exposure indicators to synth.pop data)
-1. Impact pathway calculations
+1. **Impact pathway calculations**
 (exposures meet epidemiologic literature/evidence)
     1. Impact calculations for PA
     1. Impact calculations for AP
     1. Impact calculations for injuries
     1. Proportionate Multistate Life Tables
     1. Carbon emission reductions
-1. Results presentations
+1. **Results presentations**
 (outcome definitions, level of detail, visualization)
-1. Overarching modules
+1. **Overarching modules**
     1. User interface
     1. Website contents/documentation
     1. Comparison approaches 
