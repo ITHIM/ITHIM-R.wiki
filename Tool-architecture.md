@@ -26,8 +26,10 @@ A possible way to think of **ITHIM-R Modules** could look as follows
 (exposures meet epidemiologic literature/evidence)
     1. Impact calculations for PA
     1. Impact calculations for AP
-    1. [Impact calc for injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
-    1. Proportionate Multistate Life Tables
+    1. [Event calculation for injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
+1. [From events to disease burden injuries] 
+    1. Comparative Risk Assessment applied to GBD data 
+1. Proportionate Multistate Life Tables
     1. Carbon emission reductions
 1. **Results presentations**
 (outcome definitions, level of detail, visualization)
