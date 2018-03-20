@@ -10,18 +10,21 @@ Tool architecture includes the process of:
 # ITHIM-R Modules (workflow)
 (workflow here refers to the main, linear flow from inputs to outputs. Think of it as a highly simplified architecture. Or an attempt to explore [[nomenclature]]. Also see [[master flow chart]])
 
-A possible way to think of **ITHIM-R Modules** could look as follows
+Current thinking of **ITHIM-R Modules**:
 
-1. **Data requirements**
+1. **Data sources**
 (user input data, generic data used by the tool, and their various formats, implications)
+1. **Data localization**
+(adjustments, calibration of international, national data to local settings of ITHIM application)
 1. **Data harmonization**
-(how the various data formats are converted to generic ITHIM formats)
-1. **Scenario Definition**
-(use case definitions, criteria)
-1. **Synthetic population** 
-(the product of all population input data)
+(conversion of various data formats, variable definitions, to generic ITHIM formats)
+1. **Synthetic "baseline" population** 
+(creation of a synthetic sample of 10k individuals, based on all input data)
+1. **Scenario Definition** (2 options:)  
+     1. Manipulation of baseline population through a scenario definition module (interface or code).  
+     2. creation of a synthetic "scenario" population, based on local data sources, analogous to steps for baseline population. Further: use case definitions, criteria, methodologica parameters, etc.)
 1. **Exposure calculations**
-(adding distributions of various exposure indicators to synth.pop data)
+(adding distributions of various exposure indicators to synth.pop data (baseline and scenario)
 1. **Impact pathway calculations**
 (exposures meet epidemiologic literature/evidence)
     1. Impact calculations for PA
