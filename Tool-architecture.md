@@ -33,7 +33,10 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
 (review and validation of entered data vs. synthetic population produced)
 1. **Exposure calculations**
 (adding distributions of various exposure indicators to synth.pop data (baseline and scenario)
-    1. pathway specific
+    1. PA (calculation of total METhrs/week or similar)
+    1. AP (calculation of long term exposure equivalents, PM2.5, NO2, ..)
+    1. Noise (...)
+    1. 
 1. **(Environmental Impacts Calculations)**
     1. Carbon emission reductions
     1. Air pollution background concentration
