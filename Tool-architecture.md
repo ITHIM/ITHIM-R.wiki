@@ -14,6 +14,8 @@ Current thinking of **ITHIM-R Modules**:
 
 1. **Data sources**
 (user input data, generic data used by the tool, and their various formats, implications)
+1. **Tool Parameters**
+(is the math being done in miles or km)
 1. **Data localization**
 (adjustments, calibration of international, national data to local settings of ITHIM application)
 1. **Data harmonization**
