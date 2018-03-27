@@ -42,6 +42,7 @@ Current thinking of **ITHIM-R Modules**:
     1. Carbon emission reductions
 1. **Impacts presentations**
 (outcome definitions, level of detail, visualization)
+    1. pathway specific
 1. **Overarching modules**
     1. User interface
     1. Website contents/documentation
