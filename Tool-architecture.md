@@ -20,6 +20,8 @@ Current thinking of **ITHIM-R Modules**:
 (conversion of various data formats, variable definitions, to generic ITHIM formats)
 1. **Synthetic "baseline" population** 
 (creation of a synthetic sample of 10k individuals, based on all input data)
+1. **Visualization of Baseline Data**
+(review and validation of entered data vs. synthetic population produced)
 1. **Scenario Definition** (2 options:)  
      1. Manipulation of baseline population through a scenario definition module (interface or code).  
      2. creation of a synthetic "scenario" population, based on local data sources, analogous to steps for baseline population. Further: use case definitions, criteria, methodologica parameters, etc.)
