@@ -38,8 +38,8 @@ Current thinking of **ITHIM-R Modules**:
     1. Noise reduction
 
 1. **Health Impact pathway calculations**
-(exposures meet epidemiologic literature/evidence)
-    Pathways: PA, AP, Noise, Injury
+(exposures meet epidemiologic literature/evidence)  
+    Pathways: PA, AP, Noise, Injury  
     Comparison approach (method): CRA, PIF/PAF vs. Disease burden calculation, PMSLT
     
     1. Health Impact calculations for PA
