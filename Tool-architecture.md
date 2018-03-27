@@ -10,12 +10,12 @@ Tool architecture includes the process of:
 # ITHIM-R Modules (workflow)
 (workflow here refers to the main, linear flow from inputs to outputs. Think of it as a highly simplified architecture. Or an attempt to explore [[nomenclature]]. Also see [[master flow chart]])
 
-Current thinking of **ITHIM-R Modules**:
+**ITHIM-R Modules**:  
+Below modules define the ITHIM-R project structure. They may or may not have equivalents in the tool interface structure.  
 
-1. **Data sources**
+1. **Data Sources**
 (user input data, generic data used by the tool, and their various formats, implications)
-1. **Tool Parameters**
-(is the math being done in miles or km)
+
 1. **Data localization**
 (adjustments, calibration of international, national data to local settings of ITHIM application)
 1. **Data harmonization**
@@ -59,6 +59,7 @@ Current thinking of **ITHIM-R Modules**:
 1. **Overarching modules**
     1. User interface
     1. Website contents/documentation
+    1. **Tool Parameters** ("is the math being done in miles or km?" A central place for default values, units, constants, assumptions to be called by various tool elements)
     1. Comparison approaches 
 (Impact calculation methods, CRA, lifetables, etc.)
 
