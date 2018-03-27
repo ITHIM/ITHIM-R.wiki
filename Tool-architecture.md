@@ -46,19 +46,10 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
 (exposures meet epidemiologic literature/evidence) 
 
 This module requires detailed sub-structures based on:   
-    Pathways: PA, AP, Noise, Injury  
-    Impact calculation method: PIF/PAF vs. Disease burden calculation, PMSLT  
+    Pathways: PA, AP, Noise, [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)  
+    Impact calculation method: PIF/PAF vs. CRA applied to GBD, PMSLT  
     Outcome definitions: deaths, dalys, injuries, etc. 
     
-    1. Health Impact calculations for PA
-    1. Health Impact calculations for AP
-    1. Health impact calculations Noise
-    1. [Event calculation for injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
-    1. [From events to disease burden injuries] 
-    1. Comparative Risk Assessment applied to GBD data 
-    1. Multistate life table
-
-
 1. **Impacts presentations**
 (outcome definitions, level of detail, visualization)
     1. combined pathway results
