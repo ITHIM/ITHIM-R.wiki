@@ -36,7 +36,7 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
     1. PA (calculation of total METhrs/week or similar)
     1. AP (calculation of long term exposure equivalents, PM2.5, NO2, ..)
     1. Noise (...)
-    1. (Injuries: see Health impact calculations?)
+    1. Injuries: who-hit-whom matrix, etc. See [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
 1. **(Environmental Impacts Calculations)**
     1. Carbon emissions 
     1. Air pollution background concentration
