@@ -44,6 +44,8 @@ Current thinking of **ITHIM-R Modules**:
 
 1. **(Environmental Impacts Calculations)**
     1. Carbon emission reductions
+    1. Air pollution background concentration
+    1. Noise reduction
 1. **Impacts presentations**
 (outcome definitions, level of detail, visualization)
     1. combined pathway results
