@@ -36,17 +36,19 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
     1. PA (calculation of total METhrs/week or similar)
     1. AP (calculation of long term exposure equivalents, PM2.5, NO2, ..)
     1. Noise (...)
-    1. 
+    1. (Injuries: see Health impact calculations?)
 1. **(Environmental Impacts Calculations)**
-    1. Carbon emission reductions
+    1. Carbon emissions 
     1. Air pollution background concentration
-    1. Noise reduction
+    1. Noise emissions
 
-1. **Health Impact pathway calculations**
-(exposures meet epidemiologic literature/evidence)  
+1. **Health Impact Calculations**
+(exposures meet epidemiologic literature/evidence) 
+
+This module requires detailed sub-structures based on:   
     Pathways: PA, AP, Noise, Injury  
     Impact calculation method: PIF/PAF vs. Disease burden calculation, PMSLT  
-    Outcome definitions: deaths, dalys etc. 
+    Outcome definitions: deaths, dalys, injuries, etc. 
     
     1. Health Impact calculations for PA
     1. Health Impact calculations for AP
