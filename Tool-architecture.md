@@ -22,29 +22,6 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
 (The process of adjustments, calibration of international, national data to local settings of a specific ITHIM application. This may include spatial scaling, temporal extrapolation, adjustment for population attributes, etc.)
 1. **Data Harmonization**
 (The process of conversion or matching of various data formats and  variable definitions of external data to the generic data formats used in ITHIM (e.g. mode categories))
-
-Tool architecture includes the process of:
-* identifying tool modules, sub-modules and various structural elements
-* define their relationships
-  * visually ([[Master flow chart]])
-  * by describing their inputs, functions, and outputs
-  * by defining processed data in detail (codebooks, variables, attributes)
-* defining and harmonizing a [[nomenclature]] by which structural elements are referred to. 
-* maintaining an [[overview of code files]] and other documents
-
-# ITHIM-R Modules (workflow)
-(workflow here refers to the main, linear flow from inputs to outputs. Think of it as a highly simplified architecture. Or an attempt to explore [[nomenclature]]. Also see [[master flow chart]])
-
-**ITHIM-R Modules**:  
-Below modules define the ITHIM-R project structure. They may or may not have equivalents in the tool interface structure.  
-
-1. **Data Sources**
-(user input data, generic data used by the tool, and their various formats, implications)
-
-1. **Data localization**
-(adjustments, calibration of international, national data to local settings of ITHIM application)
-1. **Data harmonization**
-(conversion of various data formats, variable definitions, to generic ITHIM formats)
 1. **Synthetic "baseline" population** 
 (creation of a synthetic sample of 10k individuals, based on all input data)
 1. **Visualization and Checking of Baseline Data**
