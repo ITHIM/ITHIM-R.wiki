@@ -42,13 +42,10 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
     1. Air pollution background concentration
     1. Noise emissions
 
-1. **Health Impact Calculations**
-(exposures meet epidemiologic literature/evidence) 
-
-This module requires detailed sub-structures based on:   
-    Pathways: PA, AP, Noise, [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)  
-    Impact calculation method: PIF/PAF vs. CRA applied to GBD, PMSLT  
-    Outcome definitions: deaths, dalys, injuries, etc. 
+1. **Health Impact Calculations** (exposures meet epidemiologic literature/evidence) This module requires detailed sub-structures based on:   
+     1. Pathways: PA, AP, Noise, [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)  
+     1. Impact calculation method: PIF/PAF vs. CRA applied to GBD, PMSLT  
+     1. Outcome definitions: deaths, dalys, injuries, etc. 
     
 1. **Impacts presentations**
 (outcome definitions, level of detail, visualization)
