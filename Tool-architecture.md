@@ -23,13 +23,13 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
 1. **Data Harmonization**
 (The process of conversion or matching of various data formats and  variable definitions of external data to the generic data formats used in ITHIM (e.g. mode categories))
 1. **Synthetic "baseline" population** 
-(creation of a synthetic sample of 10k individuals, based on all input data)
-1. **Visualization and Checking of Baseline Data**
+(The process of creating a synthetic sample of 10k individuals, through probabilistic matching of separate input data, such population, travel, health surveys)
+    1. Visualization and Checking of Baseline Data
 (review and validation of entered data vs. synthetic population produced)
-1. **Scenario Definition** (2 options:)  
+1. **Scenario Definition** (Creation of Synthetic "Scenario population") (2 options:)    
      1. Manipulation of baseline population through a scenario definition module (interface or code).  
      2. creation of a synthetic "scenario" population, based on local data sources, analogous to steps for baseline population. Further: use case definitions, criteria, methodologica parameters, etc.)
-1. **Visualization and Checking of Scenario Data**
+    1. Visualization and Checking of Scenario Population Data
 (review and validation of entered data vs. synthetic population produced)
 1. **Exposure calculations**
 (adding distributions of various exposure indicators to synth.pop data (baseline and scenario)
