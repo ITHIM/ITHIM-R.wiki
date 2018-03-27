@@ -32,6 +32,11 @@ Current thinking of **ITHIM-R Modules**:
 1. **Exposure calculations**
 (adding distributions of various exposure indicators to synth.pop data (baseline and scenario)
     1. pathway specific
+1. **(Environmental Impacts Calculations)**
+    1. Carbon emission reductions
+    1. Air pollution background concentration
+    1. Noise reduction
+
 1. **Health Impact pathway calculations**
 (exposures meet epidemiologic literature/evidence)
     1. Health Impact calculations for PA
@@ -42,10 +47,7 @@ Current thinking of **ITHIM-R Modules**:
     1. Comparative Risk Assessment applied to GBD data 
     1. Multistate life table
 
-1. **(Environmental Impacts Calculations)**
-    1. Carbon emission reductions
-    1. Air pollution background concentration
-    1. Noise reduction
+
 1. **Impacts presentations**
 (outcome definitions, level of detail, visualization)
     1. combined pathway results
