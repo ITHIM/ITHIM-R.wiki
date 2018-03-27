@@ -31,10 +31,12 @@ Current thinking of **ITHIM-R Modules**:
 (review and validation of entered data vs. synthetic population produced)
 1. **Exposure calculations**
 (adding distributions of various exposure indicators to synth.pop data (baseline and scenario)
+    1. pathway specific
 1. **Impact pathway calculations**
 (exposures meet epidemiologic literature/evidence)
     1. Impact calculations for PA
     1. Impact calculations for AP
+    1. Noise
     1. [Event calculation for injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
     1. [From events to disease burden injuries] 
     1. Comparative Risk Assessment applied to GBD data 
@@ -42,6 +44,7 @@ Current thinking of **ITHIM-R Modules**:
     1. Carbon emission reductions
 1. **Impacts presentations**
 (outcome definitions, level of detail, visualization)
+    1. combined pathway results
     1. pathway specific
 1. **Overarching modules**
     1. User interface
