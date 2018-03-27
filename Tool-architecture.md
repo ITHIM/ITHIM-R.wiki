@@ -25,6 +25,8 @@ Current thinking of **ITHIM-R Modules**:
 1. **Scenario Definition** (2 options:)  
      1. Manipulation of baseline population through a scenario definition module (interface or code).  
      2. creation of a synthetic "scenario" population, based on local data sources, analogous to steps for baseline population. Further: use case definitions, criteria, methodologica parameters, etc.)
+1. **Visualization and Checking of Baseline Data**
+(review and validation of entered data vs. synthetic population produced)
 1. **Exposure calculations**
 (adding distributions of various exposure indicators to synth.pop data (baseline and scenario)
 1. **Impact pathway calculations**
@@ -36,7 +38,7 @@ Current thinking of **ITHIM-R Modules**:
     1. Comparative Risk Assessment applied to GBD data 
     1. Multistate life table
     1. Carbon emission reductions
-1. **Results presentations**
+1. **Impacts presentations**
 (outcome definitions, level of detail, visualization)
 1. **Overarching modules**
     1. User interface
