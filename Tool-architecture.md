@@ -34,9 +34,9 @@ Current thinking of **ITHIM-R Modules**:
     1. pathway specific
 1. **Health Impact pathway calculations**
 (exposures meet epidemiologic literature/evidence)
-    1. Impact calculations for PA
-    1. Impact calculations for AP
-    1. Noise
+    1. Health Impact calculations for PA
+    1. Health Impact calculations for AP
+    1. Health impact calculations Noise
     1. [Event calculation for injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
     1. [From events to disease burden injuries] 
     1. Comparative Risk Assessment applied to GBD data 
