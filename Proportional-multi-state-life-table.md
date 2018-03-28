@@ -6,7 +6,7 @@ The PMSLT may be used when the user is interested in including trends (e.g. mort
 
 Briefly, the PMSLT consists of two main components: a general life table and a life table for each of the included disease. 
 
-# Inputs
+## Inputs
 
 * General life table: mortality rates per one year intervals, population numbers (depends on the age cohorts of interest, for example, 5 years) and total prevalent years lived with disability. Details on data sources are provided in the documentation for the PMSLT development. 
 
