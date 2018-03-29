@@ -41,13 +41,13 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
     1. AP (calculation of long term exposure equivalents, PM2.5, NO2, ..)
     1. Noise (...)
     1. Injuries: who-hit-whom matrix, etc. See [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
-
-
-1. **[[Health Impact Calculations]]** (exposures meet epidemiologic literature/evidence) This module requires detailed sub-structures based on:   
-     1. Pathways: PA, AP, Noise, [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)  
+1. **[[Health Impact Calculations (stage 1)]]** This module requires detailed sub-structures based on:   
+     1. Population Impact Fraction: PA, AP  
+     1. Events Calculation: [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module) 
+1. **[[Health Impact Calculations (stage 2)]]** This module requires detailed sub-structures based on:   
      1. Impact calculation method: PIF/PAF vs. CRA applied to GBD, PMSLT  
-     1. Outcome definitions: deaths, dalys, injuries, etc. 
-    
+     1. Conversion of injury events into disease burdens (e.g. % life long)
+     1. Outcome definitions: deaths, dalys, injuries, etc.     
 1. **[[Impacts presentations]]**
 (outcome definitions, level of detail, visualization)
     1. combined pathway results
