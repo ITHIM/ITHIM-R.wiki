@@ -31,16 +31,17 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
      2. creation of a synthetic "scenario" population, based on local data sources, analogous to steps for baseline population. Further: use case definitions, criteria, methodologica parameters, etc.)
     1. Visualization and Checking of Scenario Population Data
 (review and validation of entered data vs. synthetic population produced)
-1. **[[Exposure calculations]]**
+1. **[[Environmental Impacts Calculations]]**
+    1. Carbon emissions 
+    1. Air pollution background concentration
+    1. Noise emissions
+1. **[[Exposure calculations]] for baseline and each scenario**
 (adding distributions of various exposure indicators to synth.pop data (baseline and scenario)
     1. PA (calculation of total METhrs/week or similar)
     1. AP (calculation of long term exposure equivalents, PM2.5, NO2, ..)
     1. Noise (...)
     1. Injuries: who-hit-whom matrix, etc. See [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
-1. **[[Environmental Impacts Calculations]]**
-    1. Carbon emissions 
-    1. Air pollution background concentration
-    1. Noise emissions
+
 
 1. **[[Health Impact Calculations]]** (exposures meet epidemiologic literature/evidence) This module requires detailed sub-structures based on:   
      1. Pathways: PA, AP, Noise, [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)  
