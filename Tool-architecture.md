@@ -37,10 +37,10 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
     1. Air pollution background concentration
 1. **[[Exposure calculations]] for each scenario (for baseline see 4 above)**
     1. PA (calculation of total METhrs/week or similar)
-    1. AP (calculation of long term exposure equivalents, PM2.5, NO2, ..)
+    1. AP (calculation of long term exposure equivalents, PM2.5,..)
 1. **[[Health Impact Calculations (stage 1)]]** This module requires detailed sub-structures based on:   
      1. Population Impact Fraction: PA, AP  
-     1. Events Calculation: [Injuries]() 
+     1. Events Calculation: [Injury event calculation](https://github.com/ITHIM/ITHIM-R/wiki/Injury-Event-Calculation)
 1. **[[Health Impact Calculations (stage 2)]]** This module requires detailed sub-structures based on:   
      1. [PIF-PAF applied-directly-to-GBD-data-or-via-PMSLT](https://github.com/ITHIM/ITHIM-R/wiki/Impact-calculation-method:-PIF-PAF-applied-directly-to-GBD-data-or-via-PMSLT)
      1. [Converstion of injury events into disease burdens](https://github.com/ITHIM/ITHIM-R/wiki/Conversion-of-injury-events-into-disease-burdens-(e.g.-%25-life-long)) (e.g. % life long)
