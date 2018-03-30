@@ -23,9 +23,10 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
 1. **[[Data Harmonization]]**
 (The process of conversion or matching of various data formats and  variable definitions of external data to the generic data formats used in ITHIM (e.g. mode categories))
 1. **[[Synthetic "baseline" population]]** 
-(The process of creating a synthetic sample of 10k individuals, through probabilistic matching of separate input data, such population, travel, health surveys)
-    1. Visualization and Checking of Baseline Data
-(review and validation of entered data vs. synthetic population produced)
+    1. The process of creating a synthetic sample of 10k individuals, through probabilistic matching of separate input data from  population, travel, and health surveys)
+    2. The creation of a baseline vehicle distance dataset based on travel behaviour, occupancy factors, and transport statistics
+    3. The creation of 'Who hit Whom' matrices for baseline
+    4. Visualization and Checking of Baseline Data (review and validation of entered data vs. synthetic population produced)
 1. **[[Scenario Definition]]** (Creation of Synthetic "Scenario population") (2 options:)    
      1. Manipulation of baseline population through a scenario definition module (interface or code).  
      2. creation of a synthetic "scenario" population, based on local data sources, analogous to steps for baseline population. Further: use case definitions, criteria, methodologica parameters, etc.)
@@ -34,18 +35,15 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
 1. **[[Environmental Impacts Calculations]]**
     1. Carbon emissions 
     1. Air pollution background concentration
-    1. Noise emissions
-1. **[[Exposure calculations]] for baseline and each scenario**
-(adding distributions of various exposure indicators to synth.pop data (baseline and scenario)
+ 1. **[[Exposure calculations]] for each scenario (for baseline see 4 above)**
     1. PA (calculation of total METhrs/week or similar)
     1. AP (calculation of long term exposure equivalents, PM2.5, NO2, ..)
-    1. Noise (...)
     1. Injuries: who-hit-whom matrix, etc. See [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module)
 1. **[[Health Impact Calculations (stage 1)]]** This module requires detailed sub-structures based on:   
      1. Population Impact Fraction: PA, AP  
      1. Events Calculation: [Injuries](https://github.com/ITHIM/ITHIM-R/wiki/Injury-module) 
 1. **[[Health Impact Calculations (stage 2)]]** This module requires detailed sub-structures based on:   
-     1. Impact calculation method: PIF/PAF vs. CRA applied to GBD, PMSLT  
+     1. Impact calculation method: PIF/PAF applied directly to GBD data or via PMSLT  
      1. Conversion of injury events into disease burdens (e.g. % life long)
      1. Outcome definitions: deaths, dalys, injuries, etc.     
 1. **[[Impacts presentations]]**
