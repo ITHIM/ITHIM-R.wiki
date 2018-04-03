@@ -29,13 +29,13 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
     1. [[Exposure calculation for **PA**]] (calculation of total METhrs/week or similar)
     1. [[Exposure calculation for **AP**]] (calculation of long term exposure equivalents, PM2.5,..)
 
-1. a **[[Health Impact Calculations (PA, AP)]]**    
+8. (8a) **[[Health Impact Calculations (PA, AP)]]**    
      1. Calculation of Potential Impact Fractions (**PIF**s), or alternatively Population Atttributable Fractions (**PAF**s)
      1. Application of PIFs (or PAFs) to either:
         1. GBD-derived rates of various outcomes (YLL, YLD, deaths), or
         1. Proportionate Multi-State Life Table calculations
      
-1. b **[[Injury Impact Calculations (Crashes)]]**    
+8. (8b) **[[Injury Impact Calculations (Crashes)]]**    
      1. Events Calculation based on Who-hit-whom matrix
      1. Conversion of injury events into various units of disease burdens (e.g YLLs)
      
