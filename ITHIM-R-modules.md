@@ -1,5 +1,3 @@
-# ITHIM-R Modules
- 
 Below modules define the **ITHIM-R project structure**. They may or may not have equivalents in the tool **interface structure**.  
 The first set of modules roughly follows the **tool work flow** (workflow here refers to the main, linear flow from inputs to outputs. Think of it as a highly simplified architecture. Also see [[master flow chart]]).  
 At the bottom, **overarching modules** are listed. These affect multiple of the workflow modules.  
