@@ -22,7 +22,7 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
 (The process of adjustments, calibration of international, national data to local settings of a specific ITHIM application. This may include spatial scaling, temporal extrapolation, adjustment for population attributes, etc.)
 1. **[[Data Harmonization]]**
 (The process of conversion or matching of various data formats and  variable definitions of external data to the generic data formats used in ITHIM (e.g. mode categories))
-1. **[[Synthetic "baseline" population]]** 
+1. **[[Synthetic "baseline" data]]** 
     1. The process of creating a synthetic sample of 10k individuals, through probabilistic matching of separate input data from  population, travel, and health surveys)
     2. The creation of a baseline vehicle distance dataset based on travel behaviour, occupancy factors, and transport statistics
     3. [The creation of 'Who hit Whom' matrices for baseline](https://github.com/ITHIM/ITHIM-R/wiki/The-creation-of-'Who-hit-Whom'-matrices-for-baseline)
