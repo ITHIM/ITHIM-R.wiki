@@ -29,30 +29,30 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
     1. [[Exposure calculation for **PA**]] (calculation of total METhrs/week or similar)
     1. [[Exposure calculation for **AP**]] (calculation of long term exposure equivalents, PM2.5,..)
 
-8. (8a) **[[Health Impact Calculations (PA, AP)]]**    
-     1. Calculation of Potential Impact Fractions (**PIF**s), or alternatively Population Atttributable Fractions (**PAF**s)
-     1. Application of PIFs (or PAFs) to either:
+ 8a.  **[[Health Impact Calculations (PA, AP)]]**    
+      1. Calculation of Potential Impact Fractions (**PIF**s)
+      1. Application of PIFs (or PAFs) to either:
         1. GBD-derived rates of various outcomes (YLL, YLD, deaths), or
         1. Proportionate Multi-State Life Table calculations
      
-8. (8b) **[[Injury Impact Calculations (Crashes)]]**    
-     1. Events Calculation based on Who-hit-whom matrix
-     1. Conversion of injury events into various units of disease burdens (e.g YLLs)
-     
-1. **[[Impacts Presentations]]**
+ 8b. **[[Injury Impact Calculations (Crashes)]]**    
+      1. Events Calculation based on Who-hit-whom matrix
+      1. Conversion of injury events into various units of disease burdens (e.g YLLs)
+ 
+9. **[[Impacts Presentations]]**
 (outcome definitions, level of detail, aggregation, visualization)
     1. combined pathway results
     1. pathway specific
 
 
-1. **Overarching modules**
+10. **Overarching modules**
     1. [[User interface]] (including data visualization, explortation and validation features)
     1. [[Website contents/documentation]]
     1. [[Tool Parameters]] ("is the math being done in miles or km?" A central place for default values, units, constants, assumptions to be called by various tool elements)
 
 
 
-1. **Overarching project domains**
+11. **Overarching project domains**
     1. [[Coding guidelines]]
     1. [[Documentation]]
     1. [[Scientific publications]]
