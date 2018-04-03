@@ -1,5 +1,5 @@
 Tool architecture includes the process of:
-* identifying tool modules, sub-modules and various structural elements
+* identifying [ITHIM-R modules], sub-modules and various structural elements
 * define their relationships
   * visually ([[Master flow chart]])
   * by describing their inputs, functions, and outputs
