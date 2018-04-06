@@ -26,18 +26,22 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
     1. **[[Background AP concentration]]** (i.e. as affected under scenario conditions)
 
 1. **Exposure Calculations** for each scenario (for baseline only as needed beyond Synthetic Baseline Data)
-    1. [[Exposure calculation for **PA**]] (calculation of total METhrs/week or similar)
-    1. [[Exposure calculation for **AP**]] (calculation of long term exposure equivalents, PM2.5,..)
+    1. [[Exposure calculation for PA]] (calculation of total METhrs/week or similar)
+    1. [[Exposure calculation for AP]] (calculation of long term exposure equivalents, PM2.5,..)
 
- 8a.  **[[Health Impact Calculations (PA, AP)]]**    
-      1. Calculation of Potential Impact Fractions (**PIF**s)
-      1. Application of PIFs (or PAFs) to either:
-        1. GBD-derived rates of various outcomes (YLL, YLD, deaths), or
-        1. Proportionate Multi-State Life Table calculations
+8. **Impact Calculations**  
+ 
+    A. **[[Health Impact Calculations (PA, AP)]]** 
+ 
+    1. Calculation of Potential Impact Fractions (**PIF**s)  
+    2. Application of PIFs (or PAFs) to either:  
+        1. GBD-derived rates of various outcomes (YLL, YLD, deaths), or  
+        2. Proportionate Multi-State Life Table calculations  
      
- 8b. **[[Injury Impact Calculations (Crashes)]]**    
-      1. Events Calculation based on Who-hit-whom matrix
-      1. Conversion of injury events into various units of disease burdens (e.g YLLs)
+    B. **[[Injury Impact Calculations (Crashes)]]**   
+   
+    1. Events Calculation based on Who-hit-whom matrix
+    1. Conversion of injury events into various units of disease burdens (e.g YLLs)
  
 9. **[[Impacts Presentations]]**
 (outcome definitions, level of detail, aggregation, visualization)
