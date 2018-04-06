@@ -12,7 +12,7 @@ The module names will be a key part of **project and tool [[nomenclature]]** (i.
 1. **[[Data Harmonization]]**
 (The process of conversion or matching of various data formats and  variable definitions of external data to the generic data formats used in ITHIM (e.g. mode categories))
 
-1. **Synthetic Baseline Data** (i.e. individual data, vehicle data, crash data 
+1. **Synthetic Baseline Data** (i.e. individual data, vehicle data, crash data) 
     1. The process of creating a **[[Synthetic population]]** (sample of 10k individuals), through probabilistic matching of separate input data from  population, travel, and health surveys, for baseline.
     2. The creation of a **[[Vehicle distance dataset]]** based on travel behaviour, occupancy factors, and transport statistics, for baseline.
     3. The creation of a **[[Who-hit-whom matrix]]** based on crash statistics, for baseline.
