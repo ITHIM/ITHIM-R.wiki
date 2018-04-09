@@ -28,5 +28,5 @@
     1. [[Coding guidelines]]
     1. [[Documentation]]
     1. [[Scientific publications]]
-    1. Dissemenination
+    1. Dissemination
     1. Case studies/applications
