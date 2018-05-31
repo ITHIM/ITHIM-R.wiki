@@ -4,20 +4,20 @@ Root-directory
 /ITHIM-R
 
 1. **[[Data Sources]]**
-(Everything related to external data, i.e. user input data, generic data used by the tool, and their various formats, implications, metadata)
-/data_sources
-    /international_data
-        /demographics
-        /travel
-        /physical_activity
-        /other
-    /local_data
-        /demographics
-            /case_study_name
-            /zurich
-        /travel
-        /physical_activity
-        /other
+(Everything related to external data, i.e. user input data, generic data used by the tool, and their various formats, implications, metadata)  
+/data_sources  
+     /international_data  
+        /demographics  
+        /travel  
+        /physical_activity  
+        /other  
+     /local_data  
+        /demographics  
+            /case_study_name  
+            /zurich  
+        /travel  
+        /physical_activity  
+        /other  
 
 1. **[[Data Localization]]**
 (The process of adjustments, calibration of international, national data to local settings of a specific ITHIM application. This may include spatial scaling, temporal extrapolation, adjustment for population attributes, etc.)
