@@ -85,7 +85,7 @@ HARMONIZATION/
                zurich/  
            other/  
 
-4. === Synthetic Baseline Data (i.e. individual data, vehicle data, crash data) 
+4. === [[Synthetic Baseline Data]] (i.e. individual data, vehicle data, crash data) 
     1. The process of creating a **[[Synthetic population]]** (sample of 10k individuals), through probabilistic matching of separate input data from  population, travel, and health surveys, for baseline.  
 
 SYNTHPOP/  
@@ -118,7 +118,7 @@ CRASHMATRIX/
                case_study_name/  
                zurich/  
 
-5. === Scenario Definition (Creation of "Synthetic counterfactual data") (2 options:)    
+5. === [[Scenario Definition]] (Creation of "Synthetic counterfactual data") (2 options:)    
      1. Manipulation of baseline data through a **[[Scenario definition module]]** (interface or code).  
      2. Creation of  **[[Synthetic scenario data]]**, based on local data sources, analogous to steps for baseline data above.   
 
@@ -142,7 +142,7 @@ SCENARIO/
                case_study_name/  
                zurich/  
 
-6. === Environmental Impacts Calculations
+6. === [[Environmental Impacts Calculations]]
     1. **[[Carbon emissions]]**   
 
 CARBON/  
@@ -159,7 +159,7 @@ APBG/
     data/  
         AP_data/  
 
-7. === Exposure Calculations for each scenario (for baseline only as needed beyond Synthetic Baseline Data)
+7. === [[Exposure Calculations for each scenario]] (for baseline only as needed beyond Synthetic Baseline Data)
     1. [[Exposure calculation for PA]] (calculation of total METhrs/week or similar)  
 
 PAEXP/  
@@ -176,7 +176,7 @@ APEXP/
     data/  
         APexp_data/  
 
-8. === Impact Calculations
+8. === [[Impact Calculations]]
     A. **[[Health Impact Calculations (PA, AP)]]** 
     1. Calculation of Potential Impact Fractions (**PIF**s)  
     2. Application of PIFs (or PAFs) to either:  
@@ -210,7 +210,7 @@ RESULTS/
         pathway_results/  
         combined_results/  
   
-10. === Overarching modules
+10. === [[Overarching modules]]
     1. [[User interface]] (including data visualization, exploration and validation features)
     1. [[Website contents/documentation]]
     1. [[Tool Parameters]] ("is the math being done in miles or km?" A central place for default values, units, constants, assumptions to be called by various tool elements)
@@ -221,7 +221,7 @@ TOOLPARAMETERS/
 ....data/  
 
 
-11. === Overarching project domains
+11. === [[Overarching project domains]]
     1. [[Coding guidelines]]
     1. [[Documentation]]
     1. [[Scientific publications]]
