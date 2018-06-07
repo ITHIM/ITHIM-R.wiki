@@ -1,10 +1,10 @@
-**WIP**  
+= WIP
 below contents are produced in this gdoc:https://docs.google.com/document/d/1K1CAymRdae3Dx8ReNB6VVqFr2PbbAmaj38JCzZf1BzU/edit#heading=h.gjdgxs 
 (I use Rdoc format for proper - more or less - display of indented structure)  
 (indent using 4 spaces for each sub-level. Also 2 spaces after each line)  
 (the numbered text is from [[ITHIM R modules]] ...and could be removed/cleaned eventually)  
   
-** Generic R-Package components**  
+== Generic R-Package components
     Code (R/)  
     Package Metadata (DESCRIPTION)  
     Object documentation (man/)  
@@ -18,11 +18,12 @@ below contents are produced in this gdoc:https://docs.google.com/document/d/1K1C
     User interface (shiny/)  
 
 
-**Folder/Directory structure ITHIM-R**  
-Root-directory  
+== Folder/Directory structure ITHIM-R
+Root-directory
+  
+*ITHIM-R/*
 
-ITHIM-R/  
-1. **[[Data Sources]]**  
+1. === [[Data Sources]]
 (Everything related to external data, i.e. user input data, generic data used by the tool, and their various formats, implications, metadata)  
   
 DATASOURCES/  
@@ -46,7 +47,7 @@ DATASOURCES/
                zurich/  
            other/  
 
-1. **[[Data Localization]]**
+2. === [[Data Localization]]
 (The process of adjustments, calibration of international, national data to local settings of a specific ITHIM application. This may include spatial scaling, temporal extrapolation, adjustment for population attributes, etc.)  
 
 LOCALIZATION/  
@@ -65,7 +66,7 @@ LOCALIZATION/
                zurich/  
            other/  
 
-1. **[[Data Harmonization]]**
+3. === [[Data Harmonization]]
 (The process of conversion or matching of various data formats and  variable definitions of external data to the generic data formats used in ITHIM (e.g. mode categories))  
 
 HARMONIZATION/  
@@ -84,7 +85,7 @@ HARMONIZATION/
                zurich/  
            other/  
 
-1. **Synthetic Baseline Data** (i.e. individual data, vehicle data, crash data) 
+4. === Synthetic Baseline Data (i.e. individual data, vehicle data, crash data) 
     1. The process of creating a **[[Synthetic population]]** (sample of 10k individuals), through probabilistic matching of separate input data from  population, travel, and health surveys, for baseline.  
 
 SYNTHPOP/  
@@ -117,7 +118,7 @@ CRASHMATRIX/
                case_study_name/  
                zurich/  
 
-1. **Scenario Definition** (Creation of "Synthetic counterfactual data") (2 options:)    
+5. === Scenario Definition (Creation of "Synthetic counterfactual data") (2 options:)    
      1. Manipulation of baseline data through a **[[Scenario definition module]]** (interface or code).  
      2. Creation of  **[[Synthetic scenario data]]**, based on local data sources, analogous to steps for baseline data above.   
 
@@ -141,7 +142,7 @@ SCENARIO/
                case_study_name/  
                zurich/  
 
-1. **Environmental Impacts Calculations**
+6. === Environmental Impacts Calculations
     1. **[[Carbon emissions]]**   
 
 CARBON/  
@@ -158,7 +159,7 @@ APBG/
     data/  
         AP_data/  
 
-1. **Exposure Calculations** for each scenario (for baseline only as needed beyond Synthetic Baseline Data)
+7. === Exposure Calculations for each scenario (for baseline only as needed beyond Synthetic Baseline Data)
     1. [[Exposure calculation for PA]] (calculation of total METhrs/week or similar)  
 
 PAEXP/  
@@ -175,7 +176,7 @@ APEXP/
     data/  
         APexp_data/  
 
-8. **Impact Calculations**  
+8. === Impact Calculations
     A. **[[Health Impact Calculations (PA, AP)]]** 
     1. Calculation of Potential Impact Fractions (**PIF**s)  
     2. Application of PIFs (or PAFs) to either:  
@@ -197,7 +198,7 @@ IMPACTS_INJ/
         injevents/  
         injimpactunits/  
 
-9. **[[Impacts Presentations]]**
+9. === [[Impacts Presentations]]
 (outcome definitions, level of detail, aggregation, visualization)
     1. combined pathway results
     1. pathway specific
@@ -209,8 +210,8 @@ RESULTS/
         pathway_results/  
         combined_results/  
   
-10. **Overarching modules**
-    1. [[User interface]] (including data visualization, explortation and validation features)
+10. === Overarching modules
+    1. [[User interface]] (including data visualization, exploration and validation features)
     1. [[Website contents/documentation]]
     1. [[Tool Parameters]] ("is the math being done in miles or km?" A central place for default values, units, constants, assumptions to be called by various tool elements)
   
@@ -220,7 +221,7 @@ TOOLPARAMETERS/
 ....data/  
 
 
-11. **Overarching project domains**
+11. === Overarching project domains
     1. [[Coding guidelines]]
     1. [[Documentation]]
     1. [[Scientific publications]]
