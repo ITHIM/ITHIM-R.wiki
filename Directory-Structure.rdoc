@@ -1,15 +1,17 @@
 Here is the current structure (20/09/2019). 
 
-**ITHIM-R package** 
+=== ITHIM-R package
+
 The key components of the package are in
 - R/   --  all the functions for ITHIM-R, with (generally) one file per function and the filename the same as the function name
-- inst/extdata/   -- all the processed data we use for case studies, which is subdivided into local/ and global/.
-    - global/  -- the dose--response relationships and, for now at least, emissions. (These data could potentially be moved to data/ and be loaded automatically with the library.)
-    - local/  -- are location-specific folders, e.g. accra/. Within each folder should be the same input files - same naming conventions, same structures.
+  - inst/extdata/   -- all the processed data we use for case studies, which is subdivided into local/ and global/.
+  - global/  -- the dose--response relationships and, for now at least, emissions. (These data could potentially be moved to data/ and be loaded automatically with the library.)
+ - local/  -- are location-specific folders, e.g. accra/. Within each folder should be the same input files - same naming conventions, same structures.
 - docs/  -- pkgdown documentation
 - man/  -- Rd documentation
 
-**Internal**
+=== Internal
+
 The things that are just for us/for our development:
 - tests/testthat/  -- old tests, not in use
 - code/  -- our data processing scripts - subdivided by module and city
@@ -21,7 +23,7 @@ The things that are just for us/for our development:
 
 
 
-**WIP**  
+== WIP
 below contents are produced in this gdoc:https://docs.google.com/document/d/1K1CAymRdae3Dx8ReNB6VVqFr2PbbAmaj38JCzZf1BzU/edit#heading=h.gjdgxs 
 (I use Rdoc format for proper - more or less - display of indented structure)  
 (indent using 4 spaces for each sub-level. Also 2 spaces after each line)  
