@@ -21,7 +21,7 @@
     5. **[[GBD processed]]**
     6. **[[population processed]]**
 1. **[[Synthetic population]]** 
-1. **Scenario Definition** 
+1. **[[Scenario Definition]]** 
 1. **[[Exposure and Impact Calculations]]**
     1. **[[Air pollution exposure and impact]]** 
     1. **[[Physical activity exposure and impact]]** 
