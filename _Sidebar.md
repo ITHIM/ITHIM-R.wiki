@@ -22,8 +22,6 @@
     6. **[[population processed]]**
 1. **[[Synthetic population]]** 
 1. **Scenario Definition** 
-     1. **[[Scenario definition module]]** .  
-     2. **[[Synthetic scenario data]]** 
 1. **Environmental Impacts Calculations**
     1. **[[Carbon emissions]]** 
     1. **[[Background AP concentration]]** 
