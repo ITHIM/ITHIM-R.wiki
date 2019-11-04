@@ -33,4 +33,14 @@ We change ''other'' trips to ''motorcycle'' and add in some new ''motorcycle''. 
 # Mexico City
 
 
+## table to copy/paste:
+
+|City          | C 1 | C 2| C 3| C 4|
+| ---          | --- | ---| ---| ---|
+| Bogota       | 816 | 38 | 30 | 32 |
+| Barranquilla | 532 | 22 | 34 | 44 |
+| Buenos Aires | 413 | 27 | 44 | 29 |
+| Caracas      | 419 | 31 | 37 | 32 |
+| Sao Paulo    | 428 | 36 | 41 | 23 |
+
 
