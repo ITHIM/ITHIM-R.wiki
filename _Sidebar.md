@@ -22,12 +22,11 @@
     6. **[[population processed]]**
 1. **[[Synthetic population]]** 
 1. **Scenario Definition** 
-1. **Environmental Impacts Calculations**
-    1. **[[Carbon emissions]]** 
-    1. **[[Background AP concentration]]** 
-1. **Exposure Calculations** 
-    1. [[Exposure calculation for PA]] 
-    1. [[Exposure calculation for AP]] 
+1. **[[Exposure and Impact Calculations]]**
+    1. **[[Air pollution exposure and impact]]** 
+    1. **[[Physical activity exposure and impact]]** 
+    1. **[[Injury exposure and impact]]**
+    1. **[[Health impact calculations]]**
 8. **Impact Calculations**  
     A. **[[Health Impact Calculations (PA, AP)]]**    
     B. **[[Injury Impact Calculations (Crashes)]]**     
