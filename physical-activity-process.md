@@ -1,6 +1,5 @@
 # Accra
 
-Copied from Sao Paulo
 
 # Sao Paulo
 
