@@ -20,10 +20,7 @@
     4. **[[injuries processed]]**
     5. **[[GBD processed]]**
     6. **[[population processed]]**
-1. **Synthetic Baseline Data** 
-    1. **[[Synthetic population]]** 
-    2. **[[Vehicle distance dataset]]** 
-    3. **[[Who-hit-whom matrix]]** 
+1. **[[Synthetic population]]** 
 1. **Scenario Definition** 
      1. **[[Scenario definition module]]** .  
      2. **[[Synthetic scenario data]]** 
