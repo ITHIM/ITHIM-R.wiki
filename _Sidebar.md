@@ -1,6 +1,5 @@
 **[[ITHIM-R-modules]]**
 1. **[[Data Sources]]**
-    1. **[[population source]]**
     1. **[[trips (travel survey) source]]**
     2. **[[physical activity source]]**
     3. **[[air pollution source]]**
