@@ -1,4 +1,4 @@
-|City          | Background PM2.5 | Transport fraction| Source apportionment | Distributions |
+|City          | Background PM2.5 | Distribution | Transport fraction| Source apportionment |
 | ---          | --- | ---| ---| ---|
 | Bogota       |  |  |  |  |
 | Buenos Aires |  |  |  |  |
