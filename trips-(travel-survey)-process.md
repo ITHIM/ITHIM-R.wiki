@@ -1,3 +1,8 @@
+Points to include
+- which columns were in the original, and which were added
+- are there stages
+- have we added walk stages to PT trips
+
 # Accra
 
 We change ''other'' trips to ''motorcycle'' and add in some new ''motorcycle''. We add short walks to bus trips. See [[trips (travel survey) source]] for reference.
