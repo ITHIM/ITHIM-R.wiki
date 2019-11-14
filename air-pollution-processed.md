@@ -1,5 +1,1 @@
-|City          | Background PM2.5 | Distribution | Transport fraction| Source apportionment |
-| ---          | --- | ---| ---| ---|
-| Bogota       |  |  |  |  |
-| Buenos Aires |  |  |  |  |
-| Sao Paulo    |  |  |  |  |
+See [all parameter inputs](https://github.com/ITHIM/ITHIM-R/blob/master/all_city_parameter_inputs.csv)
