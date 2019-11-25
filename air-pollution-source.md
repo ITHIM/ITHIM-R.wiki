@@ -40,7 +40,7 @@ Code is here: \ITHIM-R\code\ transport_emission_estimates_mexico_city.R
 ### Buenos Aires
 
 
-### Santiago Notes
+### Santiago
 Transport emission estimates for Mexico City and Santiago using Bogota: Using travel surveys, calculated the distance travelled (in relative terms also works) by ‘road-based’ motorised modes but excluding LDV and HDV as these are not included in the travel surveys. The distance calculated corresponds to the city population and not just the sample. Using this distance, we calculate emissions per km for each mode, and then estimate emissions for other cities using the corresponding distance travelled by each mode. Once the emissions for different modes are calculated (for LDV and HDV emissions are same as reported in EDGAR database), we calculate the percent contributions by each mode.
 
 EDGAR estimates of transport emission shares across the modes do not seem correct. It reports 4% of transport emissions from passenger cars. This is similar to Brazilian cities where we know ethanol is used. But I checked Chile doesn’t have that. I would use a non-ethanol city such as Bogota to estimate.
