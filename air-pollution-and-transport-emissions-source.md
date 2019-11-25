@@ -2,7 +2,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Accra | [Notes](#accra)
  |  |  |  |  | |
-| Sao Paulo |  |  |  |  |  | |
+| Sao Paulo | Refer Thiago's manuscript and Marko's Analytica |  |  |  |  | |
 | Belo Horizonte |  |  |  |  |  | |
 | Bogota  | Traffic emissions using EDGAR database; Concentrations from WHO database |  | V:\Studies\MOVED\HealthImpact\Data\TIGTHAT\global transport source apportionment ; http://apps.who.int/gho/data/view.main.AMBIENTCITY2016?lang=en |  |  | |
 | Mexico city | Traffic emissions using EDGAR database; Concentrations from WHO database |  | V:\Studies\MOVED\HealthImpact\Data\TIGTHAT\global transport source apportionment ; http://apps.who.int/gho/data/view.main.AMBIENTCITY2016?lang=en |  | ITHIM-R\code\processing traffic emissions | Buses (0.439), heavy duty vehicles (0.257), light duty vehicles (0.176), motorcycles (0.038), passenger cars (0.09) Corrected version: Buses (0.0596), heavy duty vehicles (0.0454), light duty vehicles (0.0312), motorcycles (0.00282), passenger cars (0.861) Two estimates in the Mexico city transport emission shares—one corrected and one using EDGAR|
