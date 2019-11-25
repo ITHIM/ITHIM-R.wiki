@@ -1,6 +1,6 @@
 | City  |  Source of data |  Year of data collection |  Location of data (e.g. in v-drive, web link) |  Data security status (e.g. openly available, need to be anonymised) |  Data extracted for ITHIM R |  Notes|
 | --- | --- | --- | --- | --- | --- | --- |
-| Accra | The processing and data sources explained in Accra manuscript; V:\Studies\MOVED\HealthImpact\Data\TIGTHAT\Accra\Paper;Spreadsheet here: V:\Studies\MOVED\HealthImpact\Data\TIGTHAT\Accra\Accra report for July 2018 (Rahul)\traffic emissions calculations.xlsx
+| Accra | [Notes](#accra-notes)
  |  |  |  |  | |
 | Sao Paulo |  |  |  |  |  | |
 | Belo Horizonte |  |  |  |  |  | |
@@ -11,3 +11,23 @@
 | New Delhi |  |  |  |  |  | |
 | Bengaluru  |  |  |  |  |  | |
 | Visakhapatnam |  |  |  |  |  | |
+
+
+## Notes
+
+### Accra Notes
+The processing and data sources explained in Accra manuscript; V:\Studies\MOVED\HealthImpact\Data\TIGTHAT\Accra\Paper;Spreadsheet here: V:\Studies\MOVED\HealthImpact\Data\TIGTHAT\Accra\Accra report for July 2018 (Rahul)\traffic emissions calculations.xlsx
+
+### SP Notes
+
+
+### Belo Horizonte Notes
+
+
+### Bogota Notes
+
+
+### Buenos Aires Notes
+
+
+### Santiago Notes
